@@ -3,7 +3,7 @@
 Represents a molecule as a 2,048-bit binary fingerprint recording which circular substructures are present within a radius of three bonds, computed with RDKit and sensitive to stereochemistry. Rogers and Hahn introduced extended-connectivity fingerprints specifically for structure-activity modelling rather than substructure search, iteratively updating atom identifiers with information from their neighbourhoods and hashing the result. Bit collisions let one bit stand for more than one substructure, and the binary form records presence while discarding how often a feature occurs.
 
 This model was incorporated on 2023-12-01.
-Last packaged on 2026-08-31.
+Last packaged on 2026-12-18.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 2048 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `1`
 - **Environment Size (Mb):** `445`
-- **Image Size (Mb):** `441.79`
+- **Image Size (Mb):** `161.38`
 
 **Computational Performance (seconds):**
-- 10 inputs: `29.82`
-- 100 inputs: `20.68`
-- 10000 inputs: `46.67`
+- 10 inputs: `26.8`
+- 100 inputs: `17.82`
+- 10000 inputs: `32.71`
 
 ### References
 - **Source Code**: [https://www.rdkit.org/docs](https://www.rdkit.org/docs)
